@@ -8,6 +8,7 @@
 
 - **[logistics](https://github.com/pdemagny/logistics)**: a Claude Code workflow that takes a feature idea or a bug report to a reviewed pull request. It interviews you for a brief, then specifies and plans with Spec Kit, reviews the design, implements, reviews the code and opens the PR. Each phase runs in its own subagent on a model sized to the job, and it only stops you at the few gates where the decision is yours.
 - **[metrik](https://github.com/pdemagny/metrik)**: an HTTP health checker for web apps, written in Go. Concurrent probes, JSON health indicators, retries with backoff, a circuit breaker and alerts. It ships with Helm charts and Pulumi stacks for Kubernetes, and signed images built with ko and published to ghcr.io.
+- **[clig-audit](https://github.com/pdemagny/clig-audit)**: an agent skill that audits a command-line tool against the [Command Line Interface Guidelines](https://clig.dev/). It checks 101 rules against the code and a sandboxed build, scores each section and the whole tool out of 100, and gives a recommendation with evidence for every violation. It changes no code, and a later run can show what improved since the last one.
 
 🔭 My most recent humble open-source contributions:
 
